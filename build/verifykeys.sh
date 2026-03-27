@@ -13,7 +13,7 @@ fi
 
 OFFICIAL_FINGERPRINT="C8:5B:88:57:00:95:85:CE:32:01:4C:C1:B9:BC:16:87:3B:AA:2A:DE:89:36:64:E0:92:9B:BD:86:97:C6:63:D9"
 
-BUILD_FINGERPRINT="vendor/lineage-priv/keys/releasekey.x509.pem"
+BUILD_FINGERPRINT="vendor/matrixx-priv/keys/releasekey.x509.pem"
 
 CERT_FINGERPRINT=$("$KEYTOOL_PATH" -printcert -file "$BUILD_FINGERPRINT" \
     | grep -m1 "SHA256:" \
