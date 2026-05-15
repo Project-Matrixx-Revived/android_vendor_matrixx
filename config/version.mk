@@ -4,7 +4,7 @@ PRODUCT_VERSION_MINOR = 0
 # Increase MatrixxRevived Version with each major release.
 MATRIXX_BASE_VERSION := 12.2.0
 
-MATRIXX_CODENAME := Aurora
+MATRIXX_CODENAME := Binary
 
 MATRIXX_BUILD_TYPE := $(shell vendor/matrixx/build/verifykeys.sh $(DEFAULT_SYSTEM_DEV_CERTIFICATE))
 
