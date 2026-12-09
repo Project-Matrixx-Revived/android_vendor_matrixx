@@ -36,10 +36,10 @@ $(MATRIXX_TARGET_PACKAGE): $(INTERNAL_OTA_PACKAGE_TARGET)
 	echo -e "${CL_BLD}${CL_WHT}💾 Size:${CL_RST}     ${CL_BLD}${CL_YEL}$(shell du -h $(MATRIXX_TARGET_PACKAGE) | cut -f1)${CL_RST}" >&2
 	echo -e "${CL_BLD}${CL_WHT}⏱️ Finished At:${CL_RST} ${CL_BLD}${CL_MAG}$(shell date '+%Y-%m-%d %H:%M:%S')${CL_RST}" >&2
 	echo -e "" >&2
-	echo -e "${CL_BLD}${CL_RED}                ❤️ Thank you for building Project Matrixx! ❤️${CL_RST}" >&2
+	echo -e "${CL_BLD}${CL_RED}                ❤️ Thank you for building Project MatrixxRevived! ❤️${CL_RST}" >&2
 	echo -e "" >&2
 	echo -e "${CL_BLD}${CL_GRN}=============================================================================${CL_RST}" >&2
-	echo -e "${CL_BLD}${CL_YEL}  🚀 Matrixx ROM is fully cooked and ready to take over your device!${CL_RST}" >&2
+	echo -e "${CL_BLD}${CL_YEL}  🚀 MatrixxRevived ROM is fully cooked and ready to take over your device!${CL_RST}" >&2
 	echo -e "${CL_BLD}${CL_GRN}=============================================================================${CL_RST}" >&2
 	echo -e "" >&2
 
