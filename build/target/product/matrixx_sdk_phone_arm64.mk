@@ -15,7 +15,7 @@
 $(call inherit-product, device/generic/goldfish/64bitonly/product/sdk_phone64_arm64.mk)
 $(call inherit-product, vendor/matrixx/build/target/product/lineage_sdk_phone_arm64_board.mk)
 
-include vendor/matrixx/build/target/product/lineage_generic_target.mk
+include vendor/matrixx/build/target/product/matrixx_generic_target.mk
 
 # Always build modules from source
 PRODUCT_MODULE_BUILD_FROM_SOURCE := true

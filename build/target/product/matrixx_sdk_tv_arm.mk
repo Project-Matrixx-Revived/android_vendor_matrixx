@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-include vendor/matrixx/build/target/product/lineage_generic_tv_target.mk
+include vendor/matrixx/build/target/product/matrixx_generic_tv_target.mk
 
 $(call inherit-product, device/google/atv/products/sdk_atv_armv7.mk)
 

@@ -14,7 +14,7 @@
 
 $(call inherit-product, device/generic/car/gsi_car_arm64.mk)
 
-include vendor/matrixx/build/target/product/lineage_generic_car_target.mk
+include vendor/matrixx/build/target/product/matrixx_generic_car_target.mk
 
 PRODUCT_USE_DYNAMIC_PARTITION_SIZE := true
 

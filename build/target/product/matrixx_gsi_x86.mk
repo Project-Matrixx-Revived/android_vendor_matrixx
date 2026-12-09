@@ -14,7 +14,7 @@
 
 $(call inherit-product, device/generic/common/gsi_x86.mk)
 
-include vendor/matrixx/build/target/product/lineage_generic_target.mk
+include vendor/matrixx/build/target/product/matrixx_generic_target.mk
 
 PRODUCT_USE_DYNAMIC_PARTITION_SIZE := true
 
