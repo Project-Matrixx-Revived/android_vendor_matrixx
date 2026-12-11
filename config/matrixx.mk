@@ -151,7 +151,10 @@ PRODUCT_PACKAGES += \
     LMOFreeformSidebar \
     OmniJaws \
     OmniStyle \
-    MatrixxWalls
+    MatrixxWalls \
+    AxSandbox \
+    AxThemeStore \
+    AxQuickLook
 
 ifeq ($(TARGET_INCLUDE_MATLOG),true)
 PRODUCT_PACKAGES += \
