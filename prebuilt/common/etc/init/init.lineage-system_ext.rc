@@ -10,3 +10,7 @@ service lineage-bugreport /system/bin/dumpstate -d -p -z
     disabled
     oneshot
     keycodes 114 115 116
+
+on post-fs-data
+    # Custom emoji font, written by FontManagerService
+    mkdir /data/fonts/emoji 0771 system system
