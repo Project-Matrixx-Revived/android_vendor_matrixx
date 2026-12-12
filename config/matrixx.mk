@@ -152,6 +152,7 @@ PRODUCT_PACKAGES += \
     OmniJaws \
     OmniStyle \
     MatrixxWalls \
+    AxSandbox \
     AxThemeStore \
     AxQuickLook
 
